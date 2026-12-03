@@ -4,7 +4,6 @@
 
 - 💻 Passionate about C/C++ and system programming.
 - 🌱 Currently learning modern C++, STL and Linux.
-- 🔭 Exploring robotics, SLAM and computer vision.
 - 🚀 Interested in high-performance backend development.
 - 🎯 Committed to continuous learning and building reliable software.
 
