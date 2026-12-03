@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lichermionex
 
-**C/C++ Developer | Linux | Robotics & SLAM**
+**C/C++ Developer | Linux **
 
 - 💻 Passionate about C/C++ and system programming.
 - 🌱 Currently learning modern C++, STL and Linux.
