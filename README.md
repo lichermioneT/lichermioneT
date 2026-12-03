@@ -1,15 +1,8 @@
 # 👋 Hi, I'm Lichermionex
 
-**C/C++ Developer | Linux **
-
-- 💻 Passionate about C/C++ and system programming.
-- 🌱 Currently learning modern C++, STL and Linux.
-- 🚀 Interested in high-performance backend development.
-- 🎯 Committed to continuous learning and building reliable software.
+Linux c/c++ 爱好者
 
 ---
-
-## 🛠️ Tech Stack
 
 <h2>🛠️ Tech Stack</h2>
 
