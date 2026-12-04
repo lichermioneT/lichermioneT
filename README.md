@@ -23,5 +23,5 @@ Linux C/C++ 爱好者
 - Linux System & Network Programming
 
 <p align="center">
-  <i>Stay curious. Keep learning. Keep building.</i>
+  <i>stay hungry stay foolish.</i>
 </p>
